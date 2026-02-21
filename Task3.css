@@ -1,0 +1,93 @@
+body {
+    height: 100vh;
+    padding: 20px;
+    margin: 15px;
+    background-color: rgb(136, 136, 222);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.calculator {
+    width: 400px;
+    height: 450px;
+    background-color: rgb(50, 48, 45);
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    border-radius: 15px;
+}
+
+#display {
+    padding: 10px;
+    margin: 20px;
+    width: 80%;
+    height: 70px;
+    text-align: right;
+    box-sizing: border-box;
+    border-radius: 15px;
+    background-color: black;
+    color: white;
+    font-size: 25px;
+
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    /* margin: 10px; */
+    padding: 40px;
+    cursor: pointer;
+}
+
+.clear {
+    background-color: rgb(39, 236, 39);
+    color: black;
+    padding: 10px;
+    font-family: sans-serif;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.operator {
+    background-color: orangered;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.fullstop {
+    background-color: rgb(135, 224, 236);
+    color: black;
+    font-size: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.number {
+    background-color: rgb(134, 114, 168);
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.equal {
+    background-color: rgb(16, 252, 16);
+    font-size: 25px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    /* width: 100px; */
+
+}
+
+button:hover {
+    transform: scale(1.1);
+}
